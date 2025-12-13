@@ -1,11 +1,14 @@
 cff-version: 1.2.0
+title: "Phytochemical Profiling and Molecular Docking Study of Rhododendron"
 message: "If you use this work, please cite it as below."
-title: "Integrated Evaluation of Phytochemical Composition and Molecular Docking Studies of Rhododendron with Anti-Cancer Potential"
-authors:
-  - family-names: "Chaturvedi"
-    given-names: "Shivani"
-    orcid: "https://orcid.org/0009-0000-1562-6581"
 type: thesis
-institution: "Jaypee University of Information Technology"
+
+authors:
+  - family-names: Chaturvedi
+    given-names: Shivani
+    orcid: https://orcid.org/0009-0000-1562-6581
+
+institution: Jaypee University of Information Technology
 year: 2023
-url: "http://ir.juit.ac.in:8080/jspui/handle/123456789/10312"
+url: http://ir.juit.ac.in:8080/jspui/handle/123456789/10312
+
