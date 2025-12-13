@@ -43,7 +43,6 @@ BibTeX:
   year = {2023},
   url = {http://ir.juit.ac.in:8080/jspui/handle/123456789/10312}
 }
-License
-
-The dissertation document is licensed under CC BY 4.0.
-Code and supporting materials are provided for academic and research use. See the LICENSE file for details.
+## License
+The dissertation document is licensed under **CC BY 4.0**.  
+Code and supporting materials are provided for academic and research use. See the `LICENSE` file for details.
